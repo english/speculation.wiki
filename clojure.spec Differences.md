@@ -1,4 +1,4 @@
-# Differences with clojure.spec
+# Differences between Speculation and clojure.spec
 
 ## Built in predicates
 
