@@ -77,7 +77,7 @@ This may seem odd at first. However, the reasoning behind this is to separate th
 required keysets and values. See [clojure.spec's rationale][keyset-rationale] for more detail on
 this feature.
 
-`S.keys` can conform both [namespaced keys][namespaced symbols] and non-namespaced keys in hashes.
+`S.keys` can conform both [[namespaced keys|Namespaced Symbols]] and non-namespaced keys in hashes.
 To require a
 non-namespaced symbol, use the `:req_un` option.
 
@@ -102,4 +102,3 @@ TODO
 [keys]: http://www.rubydoc.info/github/english/speculation/master/Speculation#keys-class_method
 [ruby-hash]: https://ruby-doc.org/core-2.4.0/Hash.html
 [keyset-rationale]: https://clojure.org/about/spec#_map_specs_should_be_of_keysets_only
-[namespaced-symbols]: /wiki/Namespaced Symbols
