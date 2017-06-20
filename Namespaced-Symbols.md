@@ -25,7 +25,7 @@ module Payment
   S.def ns(:id), Integer
 end
 
-// or alternatively
+# or alternatively
 extend Speculation::NamespacedSymbols
 
 S.def ns(User, :id), S.and(String, /\A[[:alpha:]+\z/)
