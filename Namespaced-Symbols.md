@@ -1,5 +1,3 @@
-# Namespaced Symbols
-
 Speculation has a [global registry](/wiki/Registry) for storing specs. This presents the problem of
 spec name collisions; your 'Users' module may describe an `id` as a sequence of alphanumeric
 characters, whereas your 'Payments' module describe an `id` as an integer. To allow both `id` specs

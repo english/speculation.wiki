@@ -1,5 +1,3 @@
-# Differences between Speculation and clojure.spec
-
 ## Built in predicates
 
 clojure.spec utilises its rich standard library of predicate functions and data structures when writing specs. Ruby has neither of those, so we must be creative with what we define as a 'predicate' in Speculation. Each of the following are valid Speculation predicates:

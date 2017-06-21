@@ -1,6 +1,4 @@
-# Complex Specs
-
-While [Predicates](/wiki/Predicates) form the foundation of Speculation, higher order specs allow
+While [[predicates|Predicates]] form the foundation of Speculation, higher order specs allow
 describing complex data structures easily.
 
 ## coll_of

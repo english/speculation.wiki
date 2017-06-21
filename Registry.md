@@ -1,5 +1,3 @@
-# Spec Registry
-
 Speculation allows you to store your specs in a global registry. The following demonstrates adding a
 spec named :"MyApp/id" to the registry:
 
