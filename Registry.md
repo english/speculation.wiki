@@ -21,5 +21,4 @@ S.def :"MyApp/maybe_id", S.nilable(:"MyApp/id")
 S.def :"MyApp/ids", S.coll_of(:"MyApp/id")
 ```
 
-If you're wondering "why the weird symbols?", see [[Namespaced Symbols|Namespaced Symbols]] for
-an explanation.
+If you're wondering "why the weird symbols?", see [[Namespaced Symbols]] for an explanation.
