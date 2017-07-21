@@ -1,6 +1,6 @@
 Predicates are at the core of Speculation. They are used to validate simple values and are built
 upon to conform complex, nested and branching data structures. They enable runtime instrumentation
-of methods, verifying arguments and return vaules. In many cases they provide random data generation
+of methods, verifying arguments and return values. In many cases they provide random data generation
 for free.
 
 There are several ways to define a basic predicate:
