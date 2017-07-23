@@ -95,14 +95,14 @@ number of items to be validated makes `S.every` suitable for validating very lar
 ```ruby
 spec = S.every(Integer)
 value = [1, 2, 3]
-S.valid?(spec, value) # => true
+S.valid? spec, value # => true
 
 value = 1.upto(S.coll_check_limit).to_a
 value[S.coll_check_limit] = "not-a-number"
-S.valid?(spec, value) # => true
+S.valid? spec, value # => true
 
 value[S.coll_check_limit - 1] = "not-a-number"
-S.valid?(spec, value) # => false
+S.valid? spec, value # => false
 ```
 
 ## every_kv
@@ -114,7 +114,7 @@ fixed number of items, it is suitable for validating large Hashes.
 ```ruby
 spec = S.every_kv(String, Integer)
 value = { "foo" => 1 }
-S.valid?(spec, value) # => true
+S.valid? spec, value # => true
 ```
 
 [coll_of]: http://www.rubydoc.info/github/english/speculation/master/Speculation#coll_of-class_method
