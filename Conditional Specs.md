@@ -5,18 +5,16 @@ Speculation allows you to combine specs with [`S.or`][or] and [`S.and`][and].
 `S.and` allows you to construct a spec using multiple specs. For a given value to conform to the
 spec, it must conform to every constituent spec.
 
-```ruby
-S.valid? S.and(Integer, ->(i) { i.positive? }), "foo" # => false
-S.valid? S.and(Integer, ->(i) { i.positive? }), -1    # => false
-S.valid? S.and(Integer, ->(i) { i.positive? }), 1     # => true
-```
-
 Combining specs with `S.and` allows you reuse specs in different contexts. It also makes it easy to
 avoid calling predicate methods on objects that might not implement them. For example:
 
 ```ruby
-is_positive = ->(i) { i.positive? }
-S.valid? is_positive, "foo" # NoMethodError: undefined method `positive?' for "foo":String
+S.valid? ->(i) { i.positive? }, "foo"
+# NoMethodError: undefined method `positive?' for "foo":String
+
+S.valid? S.and(Integer, ->(i) { i.positive? }), "foo" # => false
+S.valid? S.and(Integer, ->(i) { i.positive? }), -1    # => false
+S.valid? S.and(Integer, ->(i) { i.positive? }), 1     # => true
 ```
 
 ## S.or
