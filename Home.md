@@ -8,5 +8,7 @@ Otherwise, the following order of topics is recommended:
 1. [[Predicates]]
 2. [[Registry]]
 3. [[Namespaced Symbols]]
-4. [[Complex Specs]]
+4. [[Collection Specs]]
 5. [[Conditional Specs]]
+6. [[Callable Specs]]
+/* 7. [[Instrumentation]] */
